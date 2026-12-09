@@ -68457,7 +68457,7 @@
     "number": "21",
     "grade": "Premier B Women's",
     "club": "",
-    "games": 10,
+    "games": 11,
     "goals": 4,
     "bog": 4,
     "bogFirsts": 0,
@@ -68520,6 +68520,15 @@
         "talentScore": 0
       },
       {
+        "date": "2026-05-29",
+        "round": "Round 7",
+        "grade": "Premier B Women's",
+        "goals": 0,
+        "bog": 0,
+        "inBest": false,
+        "talentScore": 0
+      },
+      {
         "date": "2026-07-24",
         "round": "Round 13",
         "grade": "Premier B Women's",
@@ -68556,7 +68565,7 @@
         "talentScore": 0
       }
     ],
-    "talentScore": 16.4
+    "talentScore": 15.7
   },
   {
     "id": "b88fc7ba-f061-415a-84f5-badf2c240dda",
@@ -68564,7 +68573,7 @@
     "number": "33",
     "grade": "Premier B Women's",
     "club": "",
-    "games": 8,
+    "games": 9,
     "goals": 6,
     "bog": 6,
     "bogFirsts": 1,
@@ -68627,6 +68636,15 @@
         "talentScore": 5
       },
       {
+        "date": "2026-05-29",
+        "round": "Round 7",
+        "grade": "Premier B Women's",
+        "goals": 0,
+        "bog": 0,
+        "inBest": false,
+        "talentScore": 0
+      },
+      {
         "date": "2026-06-12",
         "round": "Round 8",
         "grade": "Premier B Women's",
@@ -68645,7 +68663,7 @@
         "talentScore": 0
       }
     ],
-    "talentScore": 29.7
+    "talentScore": 28.0
   },
   {
     "id": "699127e1-9296-466d-8b9c-0c6d50626eee",
@@ -68653,7 +68671,7 @@
     "number": "9",
     "grade": "Premier B Women's",
     "club": "",
-    "games": 10,
+    "games": 11,
     "goals": 7,
     "bog": 21,
     "bogFirsts": 1,
@@ -68716,6 +68734,15 @@
         "talentScore": 0
       },
       {
+        "date": "2026-05-29",
+        "round": "Round 7",
+        "grade": "Premier B Women's",
+        "goals": 0,
+        "bog": 0,
+        "inBest": false,
+        "talentScore": 0
+      },
+      {
         "date": "2026-06-13",
         "round": "Round 8",
         "grade": "Premier B Women's",
@@ -68752,7 +68779,7 @@
         "talentScore": 0
       }
     ],
-    "talentScore": 66.1
+    "talentScore": 63.0
   },
   {
     "id": "e101276e-f01a-4129-a0b4-23df818f9972",
@@ -68760,8 +68787,8 @@
     "number": "16",
     "grade": "Premier B Women's",
     "club": "",
-    "games": 11,
-    "goals": 11,
+    "games": 12,
+    "goals": 12,
     "bog": 3,
     "bogFirsts": 0,
     "bestCount": 2,
@@ -68807,6 +68834,15 @@
       {
         "date": "2026-05-23",
         "round": "Round 6",
+        "grade": "Premier B Women's",
+        "goals": 1,
+        "bog": 0,
+        "inBest": false,
+        "talentScore": 5
+      },
+      {
+        "date": "2026-05-29",
+        "round": "Round 7",
         "grade": "Premier B Women's",
         "goals": 1,
         "bog": 0,
@@ -68868,7 +68904,7 @@
         "talentScore": 5
       }
     ],
-    "talentScore": 23.8
+    "talentScore": 24.2
   },
   {
     "id": "1465a726-a8ad-4c7a-b082-258258514669",
@@ -68876,11 +68912,11 @@
     "number": null,
     "grade": "Premier B Women's",
     "club": "",
-    "games": 16,
+    "games": 17,
     "goals": 6,
-    "bog": 13,
-    "bogFirsts": 0,
-    "bestCount": 7,
+    "bog": 19,
+    "bogFirsts": 1,
+    "bestCount": 8,
     "wins": 0,
     "captainGames": 0,
     "history": [
@@ -68937,6 +68973,15 @@
         "bog": 3,
         "inBest": true,
         "talentScore": 24
+      },
+      {
+        "date": "2026-05-29",
+        "round": "Round 7",
+        "grade": "Premier B Women's",
+        "goals": 0,
+        "bog": 6,
+        "inBest": true,
+        "talentScore": 54
       },
       {
         "date": "2026-06-13",
@@ -69029,7 +69074,7 @@
         "talentScore": 0
       }
     ],
-    "talentScore": 33.5
+    "talentScore": 45.6
   },
   {
     "id": "875b9b49-638c-4790-90b1-1b78b0298529",
@@ -69037,7 +69082,7 @@
     "number": null,
     "grade": "Premier B Women's",
     "club": "",
-    "games": 14,
+    "games": 15,
     "goals": 6,
     "bog": 14,
     "bogFirsts": 1,
@@ -69093,6 +69138,15 @@
       {
         "date": "2026-05-22",
         "round": "Round 6",
+        "grade": "Premier B Women's",
+        "goals": 0,
+        "bog": 0,
+        "inBest": false,
+        "talentScore": 0
+      },
+      {
+        "date": "2026-05-29",
+        "round": "Round 7",
         "grade": "Premier B Women's",
         "goals": 0,
         "bog": 0,
@@ -69172,7 +69226,7 @@
         "talentScore": 0
       }
     ],
-    "talentScore": 39.6
+    "talentScore": 38.2
   },
   {
     "id": "3d2a5c43-971d-41af-8e26-b106e3ea4701",
@@ -69180,7 +69234,7 @@
     "number": null,
     "grade": "Premier B Women's",
     "club": "",
-    "games": 12,
+    "games": 13,
     "goals": 0,
     "bog": 0,
     "bogFirsts": 0,
@@ -69209,6 +69263,15 @@
       {
         "date": "2026-05-16",
         "round": "Round 5",
+        "grade": "Premier B Women's",
+        "goals": 0,
+        "bog": 0,
+        "inBest": false,
+        "talentScore": 0
+      },
+      {
+        "date": "2026-05-29",
+        "round": "Round 7",
         "grade": "Premier B Women's",
         "goals": 0,
         "bog": 0,
@@ -69403,7 +69466,7 @@
     "number": "53",
     "grade": "Premier B Women's",
     "club": "",
-    "games": 11,
+    "games": 12,
     "goals": 2,
     "bog": 18,
     "bogFirsts": 1,
@@ -69466,6 +69529,15 @@
         "talentScore": 54
       },
       {
+        "date": "2026-05-29",
+        "round": "Round 7",
+        "grade": "Premier B Women's",
+        "goals": 0,
+        "bog": 0,
+        "inBest": false,
+        "talentScore": 0
+      },
+      {
         "date": "2026-06-12",
         "round": "Round 8",
         "grade": "Premier B Women's",
@@ -69511,7 +69583,7 @@
         "talentScore": 0
       }
     ],
-    "talentScore": 48.2
+    "talentScore": 46.2
   },
   {
     "id": "b4f30603-ce83-4e6b-9926-bc0e6f3ffe60",
@@ -69519,7 +69591,7 @@
     "number": "28",
     "grade": "Premier B Women's",
     "club": "",
-    "games": 10,
+    "games": 11,
     "goals": 3,
     "bog": 0,
     "bogFirsts": 0,
@@ -69557,6 +69629,15 @@
       {
         "date": "2026-05-16",
         "round": "Round 5",
+        "grade": "Premier B Women's",
+        "goals": 0,
+        "bog": 0,
+        "inBest": false,
+        "talentScore": 0
+      },
+      {
+        "date": "2026-05-29",
+        "round": "Round 7",
         "grade": "Premier B Women's",
         "goals": 0,
         "bog": 0,
@@ -69618,7 +69699,7 @@
         "talentScore": 0
       }
     ],
-    "talentScore": 4.7
+    "talentScore": 4.5
   },
   {
     "id": "23f64481-1304-4d0e-8f07-4acccfe2f686",
@@ -69626,11 +69707,11 @@
     "number": "48",
     "grade": "Premier B Women's",
     "club": "",
-    "games": 10,
+    "games": 11,
     "goals": 0,
-    "bog": 5,
+    "bog": 10,
     "bogFirsts": 0,
-    "bestCount": 1,
+    "bestCount": 2,
     "wins": 0,
     "captainGames": 0,
     "history": [
@@ -69680,6 +69761,15 @@
         "talentScore": 0
       },
       {
+        "date": "2026-05-29",
+        "round": "Round 7",
+        "grade": "Premier B Women's",
+        "goals": 0,
+        "bog": 5,
+        "inBest": true,
+        "talentScore": 40
+      },
+      {
         "date": "2026-06-13",
         "round": "Round 8",
         "grade": "Premier B Women's",
@@ -69725,7 +69815,7 @@
         "talentScore": 0
       }
     ],
-    "talentScore": 12.6
+    "talentScore": 24.1
   },
   {
     "id": "6de8acd3-75b3-4cac-b878-4dde46b0f6cb",
@@ -69733,7 +69823,7 @@
     "number": "29",
     "grade": "Premier B Women's",
     "club": "",
-    "games": 9,
+    "games": 10,
     "goals": 0,
     "bog": 6,
     "bogFirsts": 1,
@@ -69771,6 +69861,15 @@
       {
         "date": "2026-05-23",
         "round": "Round 6",
+        "grade": "Premier B Women's",
+        "goals": 0,
+        "bog": 0,
+        "inBest": false,
+        "talentScore": 0
+      },
+      {
+        "date": "2026-05-29",
+        "round": "Round 7",
         "grade": "Premier B Women's",
         "goals": 0,
         "bog": 0,
@@ -69823,7 +69922,7 @@
         "talentScore": 0
       }
     ],
-    "talentScore": 18.0
+    "talentScore": 17.1
   },
   {
     "id": "6ecac5e0-2e58-4aa6-a4bb-2e7b4dd4acb3",
@@ -69831,8 +69930,8 @@
     "number": "12",
     "grade": "Premier B Women's",
     "club": "",
-    "games": 13,
-    "goals": 7,
+    "games": 14,
+    "goals": 8,
     "bog": 27,
     "bogFirsts": 2,
     "bestCount": 6,
@@ -69874,6 +69973,15 @@
         "bog": 0,
         "inBest": false,
         "talentScore": 0
+      },
+      {
+        "date": "2026-05-29",
+        "round": "Round 7",
+        "grade": "Premier B Women's",
+        "goals": 1,
+        "bog": 0,
+        "inBest": false,
+        "talentScore": 5
       },
       {
         "date": "2026-06-13",
@@ -69957,7 +70065,7 @@
         "talentScore": 59
       }
     ],
-    "talentScore": 72.9
+    "talentScore": 71.6
   },
   {
     "id": "b7bcf29d-6ec3-4c01-94c2-3721c9ae50bf",
@@ -69965,7 +70073,7 @@
     "number": "13",
     "grade": "Premier B Women's",
     "club": "",
-    "games": 9,
+    "games": 10,
     "goals": 2,
     "bog": 19,
     "bogFirsts": 0,
@@ -70028,6 +70136,15 @@
         "talentScore": 32
       },
       {
+        "date": "2026-05-29",
+        "round": "Round 7",
+        "grade": "Premier B Women's",
+        "goals": 0,
+        "bog": 0,
+        "inBest": false,
+        "talentScore": 0
+      },
+      {
         "date": "2026-06-13",
         "round": "Round 8",
         "grade": "Premier B Women's",
@@ -70055,7 +70172,7 @@
         "talentScore": 0
       }
     ],
-    "talentScore": 54.0
+    "talentScore": 51.2
   },
   {
     "id": "a12e3365-5414-4a84-b2fa-2ea3d6ed171b",
@@ -70063,7 +70180,7 @@
     "number": "45",
     "grade": "Premier B Women's",
     "club": "",
-    "games": 15,
+    "games": 16,
     "goals": 0,
     "bog": 11,
     "bogFirsts": 1,
@@ -70124,6 +70241,15 @@
         "bog": 5,
         "inBest": true,
         "talentScore": 40
+      },
+      {
+        "date": "2026-05-29",
+        "round": "Round 7",
+        "grade": "Premier B Women's",
+        "goals": 0,
+        "bog": 0,
+        "inBest": false,
+        "talentScore": 0
       },
       {
         "date": "2026-06-13",
@@ -70207,7 +70333,7 @@
         "talentScore": 0
       }
     ],
-    "talentScore": 24.3
+    "talentScore": 23.5
   },
   {
     "id": "90322ee1-aef6-4bde-b527-e13cdc9b654f",
@@ -70215,7 +70341,7 @@
     "number": "95",
     "grade": "Premier B Women's",
     "club": "",
-    "games": 12,
+    "games": 13,
     "goals": 0,
     "bog": 0,
     "bogFirsts": 0,
@@ -70271,6 +70397,15 @@
       {
         "date": "2026-05-22",
         "round": "Round 6",
+        "grade": "Premier B Women's",
+        "goals": 0,
+        "bog": 0,
+        "inBest": false,
+        "talentScore": 0
+      },
+      {
+        "date": "2026-05-29",
+        "round": "Round 7",
         "grade": "Premier B Women's",
         "goals": 0,
         "bog": 0,
@@ -70340,7 +70475,7 @@
     "number": "1",
     "grade": "Premier B Women's",
     "club": "",
-    "games": 13,
+    "games": 14,
     "goals": 1,
     "bog": 6,
     "bogFirsts": 0,
@@ -70396,6 +70531,15 @@
       {
         "date": "2026-05-23",
         "round": "Round 6",
+        "grade": "Premier B Women's",
+        "goals": 0,
+        "bog": 0,
+        "inBest": false,
+        "talentScore": 0
+      },
+      {
+        "date": "2026-05-29",
+        "round": "Round 7",
         "grade": "Premier B Women's",
         "goals": 0,
         "bog": 0,
@@ -70466,7 +70610,7 @@
         "talentScore": 0
       }
     ],
-    "talentScore": 14.7
+    "talentScore": 14.2
   },
   {
     "id": "fc074362-a9ca-468e-b82e-0e08edede924",
@@ -70474,7 +70618,7 @@
     "number": "22",
     "grade": "Premier B Women's",
     "club": "",
-    "games": 15,
+    "games": 16,
     "goals": 0,
     "bog": 17,
     "bogFirsts": 2,
@@ -70530,6 +70674,15 @@
       {
         "date": "2026-05-22",
         "round": "Round 6",
+        "grade": "Premier B Women's",
+        "goals": 0,
+        "bog": 0,
+        "inBest": false,
+        "talentScore": 0
+      },
+      {
+        "date": "2026-05-29",
+        "round": "Round 7",
         "grade": "Premier B Women's",
         "goals": 0,
         "bog": 0,
@@ -70618,7 +70771,7 @@
         "talentScore": 0
       }
     ],
-    "talentScore": 38.2
+    "talentScore": 37.0
   },
   {
     "id": "ee3715ef-673a-4926-8436-f68cd133c1c6",
@@ -70626,11 +70779,11 @@
     "number": "27",
     "grade": "Premier B Women's",
     "club": "",
-    "games": 15,
+    "games": 16,
     "goals": 0,
-    "bog": 19,
+    "bog": 23,
     "bogFirsts": 0,
-    "bestCount": 6,
+    "bestCount": 7,
     "wins": 0,
     "captainGames": 0,
     "history": [
@@ -70687,6 +70840,15 @@
         "bog": 2,
         "inBest": true,
         "talentScore": 16
+      },
+      {
+        "date": "2026-05-29",
+        "round": "Round 7",
+        "grade": "Premier B Women's",
+        "goals": 0,
+        "bog": 4,
+        "inBest": true,
+        "talentScore": 32
       },
       {
         "date": "2026-06-13",
@@ -70770,7 +70932,7 @@
         "talentScore": 32
       }
     ],
-    "talentScore": 39.2
+    "talentScore": 46.0
   },
   {
     "id": "0db0213b-0772-4cc2-88b9-ffd16c7f913b",
@@ -70778,7 +70940,7 @@
     "number": "17",
     "grade": "Premier B Women's",
     "club": "",
-    "games": 13,
+    "games": 14,
     "goals": 0,
     "bog": 0,
     "bogFirsts": 0,
@@ -70834,6 +70996,15 @@
       {
         "date": "2026-05-22",
         "round": "Round 6",
+        "grade": "Premier B Women's",
+        "goals": 0,
+        "bog": 0,
+        "inBest": false,
+        "talentScore": 0
+      },
+      {
+        "date": "2026-05-29",
+        "round": "Round 7",
         "grade": "Premier B Women's",
         "goals": 0,
         "bog": 0,
@@ -70912,11 +71083,11 @@
     "number": "14",
     "grade": "Premier B Women's",
     "club": "",
-    "games": 11,
-    "goals": 1,
-    "bog": 3,
+    "games": 12,
+    "goals": 3,
+    "bog": 6,
     "bogFirsts": 0,
-    "bestCount": 1,
+    "bestCount": 2,
     "wins": 0,
     "captainGames": 0,
     "history": [
@@ -70964,6 +71135,15 @@
         "bog": 0,
         "inBest": false,
         "talentScore": 0
+      },
+      {
+        "date": "2026-05-29",
+        "round": "Round 7",
+        "grade": "Premier B Women's",
+        "goals": 2,
+        "bog": 3,
+        "inBest": true,
+        "talentScore": 34
       },
       {
         "date": "2026-06-12",
@@ -71020,7 +71200,7 @@
         "talentScore": 0
       }
     ],
-    "talentScore": 8.7
+    "talentScore": 18.2
   },
   {
     "id": "bf664df4-f1b1-4640-8329-90d6f616690e",
@@ -71028,11 +71208,11 @@
     "number": "23",
     "grade": "Premier B Women's",
     "club": "",
-    "games": 8,
+    "games": 9,
     "goals": 0,
-    "bog": 8,
+    "bog": 10,
     "bogFirsts": 0,
-    "bestCount": 3,
+    "bestCount": 4,
     "wins": 0,
     "captainGames": 0,
     "history": [
@@ -71053,6 +71233,15 @@
         "bog": 3,
         "inBest": true,
         "talentScore": 24
+      },
+      {
+        "date": "2026-05-29",
+        "round": "Round 7",
+        "grade": "Premier B Women's",
+        "goals": 0,
+        "bog": 2,
+        "inBest": true,
+        "talentScore": 16
       },
       {
         "date": "2026-06-12",
@@ -71109,7 +71298,7 @@
         "talentScore": 0
       }
     ],
-    "talentScore": 22.6
+    "talentScore": 26.7
   },
   {
     "id": "1f28df5c-df7a-4cf3-a304-0437c958035e",
@@ -71117,7 +71306,7 @@
     "number": "13",
     "grade": "Premier B Women's",
     "club": "",
-    "games": 9,
+    "games": 10,
     "goals": 4,
     "bog": 20,
     "bogFirsts": 1,
@@ -71171,6 +71360,15 @@
         "talentScore": 45
       },
       {
+        "date": "2026-05-29",
+        "round": "Round 7",
+        "grade": "Premier B Women's",
+        "goals": 0,
+        "bog": 0,
+        "inBest": false,
+        "talentScore": 0
+      },
+      {
         "date": "2026-06-12",
         "round": "Round 8",
         "grade": "Premier B Women's",
@@ -71207,7 +71405,7 @@
         "talentScore": 0
       }
     ],
-    "talentScore": 62.0
+    "talentScore": 58.8
   },
   {
     "id": "c8696994-b7bd-4664-b2bf-353506203c40",
@@ -71215,7 +71413,7 @@
     "number": "96",
     "grade": "Premier B Women's",
     "club": "",
-    "games": 12,
+    "games": 13,
     "goals": 0,
     "bog": 0,
     "bogFirsts": 0,
@@ -71271,6 +71469,15 @@
       {
         "date": "2026-05-22",
         "round": "Round 6",
+        "grade": "Premier B Women's",
+        "goals": 0,
+        "bog": 0,
+        "inBest": false,
+        "talentScore": 0
+      },
+      {
+        "date": "2026-05-29",
+        "round": "Round 7",
         "grade": "Premier B Women's",
         "goals": 0,
         "bog": 0,
@@ -71340,7 +71547,7 @@
     "number": "3",
     "grade": "Premier B Women's",
     "club": "",
-    "games": 15,
+    "games": 16,
     "goals": 3,
     "bog": 0,
     "bogFirsts": 0,
@@ -71396,6 +71603,15 @@
       {
         "date": "2026-05-22",
         "round": "Round 6",
+        "grade": "Premier B Women's",
+        "goals": 0,
+        "bog": 0,
+        "inBest": false,
+        "talentScore": 0
+      },
+      {
+        "date": "2026-05-29",
+        "round": "Round 7",
         "grade": "Premier B Women's",
         "goals": 0,
         "bog": 0,
@@ -71484,7 +71700,7 @@
         "talentScore": 5
       }
     ],
-    "talentScore": 3.9
+    "talentScore": 3.8
   },
   {
     "id": "67ab67df-5050-461d-bcea-cf0cf41418d8",
@@ -71492,7 +71708,7 @@
     "number": "46",
     "grade": "Premier B Women's",
     "club": "",
-    "games": 9,
+    "games": 10,
     "goals": 1,
     "bog": 5,
     "bogFirsts": 0,
@@ -71555,6 +71771,15 @@
         "talentScore": 0
       },
       {
+        "date": "2026-05-29",
+        "round": "Round 7",
+        "grade": "Premier B Women's",
+        "goals": 0,
+        "bog": 0,
+        "inBest": false,
+        "talentScore": 0
+      },
+      {
         "date": "2026-07-17",
         "round": "Round 12",
         "grade": "Premier B Women's",
@@ -71582,7 +71807,7 @@
         "talentScore": 13
       }
     ],
-    "talentScore": 15.0
+    "talentScore": 14.2
   },
   {
     "id": "3a126f6c-023d-45fe-adc7-489dd820ff3a",
@@ -71661,7 +71886,7 @@
     "number": "4",
     "grade": "Premier B Women's",
     "club": "",
-    "games": 11,
+    "games": 12,
     "goals": 0,
     "bog": 6,
     "bogFirsts": 1,
@@ -71708,6 +71933,15 @@
       {
         "date": "2026-05-15",
         "round": "Round 5",
+        "grade": "Premier B Women's",
+        "goals": 0,
+        "bog": 0,
+        "inBest": false,
+        "talentScore": 0
+      },
+      {
+        "date": "2026-05-29",
+        "round": "Round 7",
         "grade": "Premier B Women's",
         "goals": 0,
         "bog": 0,
@@ -71769,7 +72003,7 @@
         "talentScore": 0
       }
     ],
-    "talentScore": 16.3
+    "talentScore": 15.6
   },
   {
     "id": "e022e2fe-2f51-437d-b83e-5ac9beadc8c5",
@@ -71911,11 +72145,11 @@
     "number": "5",
     "grade": "Premier B Women's",
     "club": "",
-    "games": 12,
+    "games": 13,
     "goals": 0,
-    "bog": 17,
-    "bogFirsts": 1,
-    "bestCount": 5,
+    "bog": 23,
+    "bogFirsts": 2,
+    "bestCount": 6,
     "wins": 0,
     "captainGames": 0,
     "history": [
@@ -71974,6 +72208,15 @@
         "talentScore": 0
       },
       {
+        "date": "2026-05-29",
+        "round": "Round 7",
+        "grade": "Premier B Women's",
+        "goals": 0,
+        "bog": 6,
+        "inBest": true,
+        "talentScore": 54
+      },
+      {
         "date": "2026-06-12",
         "round": "Round 8",
         "grade": "Premier B Women's",
@@ -72028,7 +72271,7 @@
         "talentScore": 0
       }
     ],
-    "talentScore": 41.0
+    "talentScore": 54.4
   },
   {
     "id": "6d2ab80b-3516-432d-a2ee-4bfc7eab4c57",
@@ -72036,7 +72279,7 @@
     "number": "11",
     "grade": "Premier B Women's",
     "club": "",
-    "games": 12,
+    "games": 13,
     "goals": 0,
     "bog": 17,
     "bogFirsts": 1,
@@ -72099,6 +72342,15 @@
         "talentScore": 0
       },
       {
+        "date": "2026-05-29",
+        "round": "Round 7",
+        "grade": "Premier B Women's",
+        "goals": 0,
+        "bog": 0,
+        "inBest": false,
+        "talentScore": 0
+      },
+      {
         "date": "2026-06-12",
         "round": "Round 8",
         "grade": "Premier B Women's",
@@ -72153,7 +72405,7 @@
         "talentScore": 0
       }
     ],
-    "talentScore": 41.0
+    "talentScore": 39.4
   },
   {
     "id": "c64fc44b-0422-4314-b0b6-4e4db0c52673",
@@ -72161,11 +72413,11 @@
     "number": "28",
     "grade": "Premier B Women's",
     "club": "",
-    "games": 12,
+    "games": 13,
     "goals": 3,
-    "bog": 20,
+    "bog": 21,
     "bogFirsts": 0,
-    "bestCount": 7,
+    "bestCount": 8,
     "wins": 0,
     "captainGames": 0,
     "history": [
@@ -72213,6 +72465,15 @@
         "bog": 2,
         "inBest": true,
         "talentScore": 16
+      },
+      {
+        "date": "2026-05-29",
+        "round": "Round 7",
+        "grade": "Premier B Women's",
+        "goals": 0,
+        "bog": 1,
+        "inBest": true,
+        "talentScore": 8
       },
       {
         "date": "2026-06-12",
@@ -72278,7 +72539,7 @@
         "talentScore": 0
       }
     ],
-    "talentScore": 50.5
+    "talentScore": 50.8
   },
   {
     "id": "76f96599-c810-43e1-bd36-0988b8712637",
@@ -72286,7 +72547,7 @@
     "number": "9",
     "grade": "Premier B Women's",
     "club": "",
-    "games": 13,
+    "games": 14,
     "goals": 0,
     "bog": 2,
     "bogFirsts": 0,
@@ -72349,6 +72610,15 @@
         "talentScore": 0
       },
       {
+        "date": "2026-05-29",
+        "round": "Round 7",
+        "grade": "Premier B Women's",
+        "goals": 0,
+        "bog": 0,
+        "inBest": false,
+        "talentScore": 0
+      },
+      {
         "date": "2026-06-19",
         "round": "Round 9",
         "grade": "Premier B Women's",
@@ -72412,7 +72682,7 @@
         "talentScore": 0
       }
     ],
-    "talentScore": 4.4
+    "talentScore": 4.3
   },
   {
     "id": "450cbab3-9041-4d98-beba-b7d9969e1e8e",
@@ -72420,7 +72690,7 @@
     "number": "21",
     "grade": "Premier B Women's",
     "club": "",
-    "games": 14,
+    "games": 15,
     "goals": 1,
     "bog": 8,
     "bogFirsts": 0,
@@ -72472,6 +72742,15 @@
         "bog": 0,
         "inBest": false,
         "talentScore": 5
+      },
+      {
+        "date": "2026-05-29",
+        "round": "Round 7",
+        "grade": "Premier B Women's",
+        "goals": 0,
+        "bog": 0,
+        "inBest": false,
+        "talentScore": 0
       },
       {
         "date": "2026-06-13",
@@ -72555,7 +72834,7 @@
         "talentScore": 0
       }
     ],
-    "talentScore": 18.4
+    "talentScore": 17.8
   },
   {
     "id": "8cb4f8e1-a956-42b4-a8bd-67a938bcab88",
@@ -72563,7 +72842,7 @@
     "number": "10",
     "grade": "Premier B Women's",
     "club": "",
-    "games": 15,
+    "games": 16,
     "goals": 1,
     "bog": 15,
     "bogFirsts": 2,
@@ -72626,6 +72905,15 @@
         "talentScore": 54
       },
       {
+        "date": "2026-05-29",
+        "round": "Round 7",
+        "grade": "Premier B Women's",
+        "goals": 0,
+        "bog": 0,
+        "inBest": false,
+        "talentScore": 0
+      },
+      {
         "date": "2026-06-13",
         "round": "Round 8",
         "grade": "Premier B Women's",
@@ -72707,7 +72995,7 @@
         "talentScore": 24
       }
     ],
-    "talentScore": 35.4
+    "talentScore": 34.2
   },
   {
     "id": "2347e20c-249f-4e06-8ce4-2709e5580c2a",
@@ -72715,7 +73003,7 @@
     "number": "26",
     "grade": "Premier B Women's",
     "club": "",
-    "games": 4,
+    "games": 5,
     "goals": 0,
     "bog": 1,
     "bogFirsts": 0,
@@ -72742,6 +73030,15 @@
         "talentScore": 8
       },
       {
+        "date": "2026-05-29",
+        "round": "Round 7",
+        "grade": "Premier B Women's",
+        "goals": 0,
+        "bog": 0,
+        "inBest": false,
+        "talentScore": 0
+      },
+      {
         "date": "2026-06-19",
         "round": "Round 9",
         "grade": "Premier B Women's",
@@ -72760,7 +73057,7 @@
         "talentScore": 0
       }
     ],
-    "talentScore": 4.0
+    "talentScore": 3.6
   },
   {
     "id": "972d4987-eebd-4d25-a224-fc9b7c880251",
@@ -72768,7 +73065,7 @@
     "number": "15",
     "grade": "Premier B Women's",
     "club": "",
-    "games": 11,
+    "games": 12,
     "goals": 0,
     "bog": 4,
     "bogFirsts": 0,
@@ -72806,6 +73103,15 @@
       {
         "date": "2026-05-23",
         "round": "Round 6",
+        "grade": "Premier B Women's",
+        "goals": 0,
+        "bog": 0,
+        "inBest": false,
+        "talentScore": 0
+      },
+      {
+        "date": "2026-05-29",
+        "round": "Round 7",
         "grade": "Premier B Women's",
         "goals": 0,
         "bog": 0,
@@ -72876,7 +73182,7 @@
         "talentScore": 0
       }
     ],
-    "talentScore": 9.6
+    "talentScore": 9.2
   },
   {
     "id": "63c41dd3-4300-46e1-930b-a0df23f2e884",
@@ -72884,11 +73190,11 @@
     "number": "18",
     "grade": "Premier B Women's",
     "club": "",
-    "games": 12,
+    "games": 13,
     "goals": 0,
-    "bog": 10,
+    "bog": 14,
     "bogFirsts": 1,
-    "bestCount": 3,
+    "bestCount": 4,
     "wins": 0,
     "captainGames": 0,
     "history": [
@@ -72936,6 +73242,15 @@
         "bog": 0,
         "inBest": false,
         "talentScore": 0
+      },
+      {
+        "date": "2026-05-29",
+        "round": "Round 7",
+        "grade": "Premier B Women's",
+        "goals": 0,
+        "bog": 4,
+        "inBest": true,
+        "talentScore": 32
       },
       {
         "date": "2026-06-12",
@@ -73001,7 +73316,7 @@
         "talentScore": 0
       }
     ],
-    "talentScore": 24.8
+    "talentScore": 32.7
   },
   {
     "id": "8c9a0e4d-dd67-41c4-8a08-9d654a672a65",
@@ -73009,7 +73324,7 @@
     "number": "22",
     "grade": "Premier B Women's",
     "club": "",
-    "games": 10,
+    "games": 11,
     "goals": 0,
     "bog": 10,
     "bogFirsts": 0,
@@ -73072,6 +73387,15 @@
         "talentScore": 32
       },
       {
+        "date": "2026-05-29",
+        "round": "Round 7",
+        "grade": "Premier B Women's",
+        "goals": 0,
+        "bog": 0,
+        "inBest": false,
+        "talentScore": 0
+      },
+      {
         "date": "2026-06-12",
         "round": "Round 8",
         "grade": "Premier B Women's",
@@ -73108,7 +73432,7 @@
         "talentScore": 0
       }
     ],
-    "talentScore": 25.3
+    "talentScore": 24.1
   },
   {
     "id": "c8ab335f-8004-4cab-bb15-854b687ba3a0",
@@ -73116,7 +73440,7 @@
     "number": "12",
     "grade": "Premier B Women's",
     "club": "",
-    "games": 12,
+    "games": 13,
     "goals": 0,
     "bog": 0,
     "bogFirsts": 0,
@@ -73172,6 +73496,15 @@
       {
         "date": "2026-05-23",
         "round": "Round 6",
+        "grade": "Premier B Women's",
+        "goals": 0,
+        "bog": 0,
+        "inBest": false,
+        "talentScore": 0
+      },
+      {
+        "date": "2026-05-29",
+        "round": "Round 7",
         "grade": "Premier B Women's",
         "goals": 0,
         "bog": 0,
@@ -73241,11 +73574,11 @@
     "number": "5",
     "grade": "Premier B Women's",
     "club": "",
-    "games": 9,
+    "games": 10,
     "goals": 2,
-    "bog": 23,
+    "bog": 25,
     "bogFirsts": 0,
-    "bestCount": 8,
+    "bestCount": 9,
     "wins": 0,
     "captainGames": 0,
     "history": [
@@ -73304,6 +73637,15 @@
         "talentScore": 8
       },
       {
+        "date": "2026-05-29",
+        "round": "Round 7",
+        "grade": "Premier B Women's",
+        "goals": 0,
+        "bog": 2,
+        "inBest": true,
+        "talentScore": 16
+      },
+      {
         "date": "2026-06-13",
         "round": "Round 8",
         "grade": "Premier B Women's",
@@ -73331,7 +73673,7 @@
         "talentScore": 0
       }
     ],
-    "talentScore": 64.7
+    "talentScore": 66.4
   },
   {
     "id": "b19876c3-c383-4d42-ad98-a42828906ca7",
@@ -73437,7 +73779,7 @@
     "number": "15",
     "grade": "Premier B Women's",
     "club": "",
-    "games": 14,
+    "games": 15,
     "goals": 1,
     "bog": 6,
     "bogFirsts": 1,
@@ -73493,6 +73835,15 @@
       {
         "date": "2026-05-22",
         "round": "Round 6",
+        "grade": "Premier B Women's",
+        "goals": 0,
+        "bog": 0,
+        "inBest": false,
+        "talentScore": 0
+      },
+      {
+        "date": "2026-05-29",
+        "round": "Round 7",
         "grade": "Premier B Women's",
         "goals": 0,
         "bog": 0,
@@ -73572,7 +73923,7 @@
         "talentScore": 0
       }
     ],
-    "talentScore": 15.8
+    "talentScore": 15.2
   },
   {
     "id": "43e3b892-dc87-47b7-baa9-3598f17e6190",
@@ -73580,7 +73931,7 @@
     "number": null,
     "grade": "Premier B Women's",
     "club": "",
-    "games": 15,
+    "games": 16,
     "goals": 0,
     "bog": 0,
     "bogFirsts": 0,
@@ -73636,6 +73987,15 @@
       {
         "date": "2026-05-22",
         "round": "Round 6",
+        "grade": "Premier B Women's",
+        "goals": 0,
+        "bog": 0,
+        "inBest": false,
+        "talentScore": 0
+      },
+      {
+        "date": "2026-05-29",
+        "round": "Round 7",
         "grade": "Premier B Women's",
         "goals": 0,
         "bog": 0,
@@ -73732,7 +74092,7 @@
     "number": null,
     "grade": "Premier B Women's",
     "club": "",
-    "games": 14,
+    "games": 15,
     "goals": 0,
     "bog": 0,
     "bogFirsts": 0,
@@ -73788,6 +74148,15 @@
       {
         "date": "2026-05-23",
         "round": "Round 6",
+        "grade": "Premier B Women's",
+        "goals": 0,
+        "bog": 0,
+        "inBest": false,
+        "talentScore": 0
+      },
+      {
+        "date": "2026-05-29",
+        "round": "Round 7",
         "grade": "Premier B Women's",
         "goals": 0,
         "bog": 0,
@@ -80155,7 +80524,7 @@
     "number": "5",
     "grade": "Premier B Women's",
     "club": "",
-    "games": 9,
+    "games": 10,
     "goals": 3,
     "bog": 6,
     "bogFirsts": 1,
@@ -80209,6 +80578,15 @@
         "talentScore": 0
       },
       {
+        "date": "2026-05-30",
+        "round": "Round 7",
+        "grade": "Premier B Women's",
+        "goals": 0,
+        "bog": 0,
+        "inBest": false,
+        "talentScore": 0
+      },
+      {
         "date": "2026-06-13",
         "round": "Round 8",
         "grade": "Premier B Women's",
@@ -80245,7 +80623,7 @@
         "talentScore": 0
       }
     ],
-    "talentScore": 23.0
+    "talentScore": 21.8
   },
   {
     "id": "d4643194-cf13-410e-a1b8-5920733d2413",
@@ -80253,11 +80631,11 @@
     "number": "8",
     "grade": "Premier B Women's",
     "club": "",
-    "games": 14,
-    "goals": 15,
-    "bog": 12,
+    "games": 15,
+    "goals": 16,
+    "bog": 16,
     "bogFirsts": 0,
-    "bestCount": 5,
+    "bestCount": 6,
     "wins": 0,
     "captainGames": 0,
     "history": [
@@ -80305,6 +80683,15 @@
         "bog": 0,
         "inBest": false,
         "talentScore": 0
+      },
+      {
+        "date": "2026-05-30",
+        "round": "Round 7",
+        "grade": "Premier B Women's",
+        "goals": 1,
+        "bog": 4,
+        "inBest": true,
+        "talentScore": 37
       },
       {
         "date": "2026-06-13",
@@ -80388,7 +80775,7 @@
         "talentScore": 15
       }
     ],
-    "talentScore": 45.7
+    "talentScore": 53.7
   },
   {
     "id": "444b10cc-9bf9-43e3-b8c5-347b87ecc60e",
@@ -80396,8 +80783,8 @@
     "number": "6",
     "grade": "Premier B Women's",
     "club": "",
-    "games": 10,
-    "goals": 10,
+    "games": 11,
+    "goals": 11,
     "bog": 6,
     "bogFirsts": 0,
     "bestCount": 3,
@@ -80459,6 +80846,15 @@
         "talentScore": 0
       },
       {
+        "date": "2026-05-30",
+        "round": "Round 7",
+        "grade": "Premier B Women's",
+        "goals": 1,
+        "bog": 0,
+        "inBest": false,
+        "talentScore": 5
+      },
+      {
         "date": "2026-06-13",
         "round": "Round 8",
         "grade": "Premier B Women's",
@@ -80495,7 +80891,7 @@
         "talentScore": 0
       }
     ],
-    "talentScore": 31.0
+    "talentScore": 31.1
   },
   {
     "id": "f8c96cc7-daf8-4b54-8ddd-b6b47433b334",
@@ -81334,7 +81730,7 @@
     "number": "10",
     "grade": "Premier B Women's",
     "club": "",
-    "games": 12,
+    "games": 13,
     "goals": 0,
     "bog": 3,
     "bogFirsts": 0,
@@ -81397,6 +81793,15 @@
         "talentScore": 0
       },
       {
+        "date": "2026-05-30",
+        "round": "Round 7",
+        "grade": "Premier B Women's",
+        "goals": 0,
+        "bog": 0,
+        "inBest": false,
+        "talentScore": 0
+      },
+      {
         "date": "2026-06-13",
         "round": "Round 8",
         "grade": "Premier B Women's",
@@ -81451,7 +81856,7 @@
         "talentScore": 0
       }
     ],
-    "talentScore": 6.9
+    "talentScore": 6.7
   },
   {
     "id": "8fb84ca9-fa30-4ae2-ab3f-5ceb45133c89",
@@ -81459,7 +81864,7 @@
     "number": "9",
     "grade": "Premier B Women's",
     "club": "",
-    "games": 12,
+    "games": 13,
     "goals": 0,
     "bog": 15,
     "bogFirsts": 1,
@@ -81522,6 +81927,15 @@
         "talentScore": 0
       },
       {
+        "date": "2026-05-30",
+        "round": "Round 7",
+        "grade": "Premier B Women's",
+        "goals": 0,
+        "bog": 0,
+        "inBest": false,
+        "talentScore": 0
+      },
+      {
         "date": "2026-06-13",
         "round": "Round 8",
         "grade": "Premier B Women's",
@@ -81576,7 +81990,7 @@
         "talentScore": 0
       }
     ],
-    "talentScore": 36.4
+    "talentScore": 34.9
   },
   {
     "id": "51b83b4a-22d1-457c-af5f-977413a8d150",
@@ -81584,7 +81998,7 @@
     "number": "28",
     "grade": "Premier B Women's",
     "club": "",
-    "games": 11,
+    "games": 12,
     "goals": 1,
     "bog": 20,
     "bogFirsts": 1,
@@ -81618,6 +82032,15 @@
         "bog": 4,
         "inBest": true,
         "talentScore": 37
+      },
+      {
+        "date": "2026-05-30",
+        "round": "Round 7",
+        "grade": "Premier B Women's",
+        "goals": 0,
+        "bog": 0,
+        "inBest": false,
+        "talentScore": 0
       },
       {
         "date": "2026-06-13",
@@ -81692,7 +82115,7 @@
         "talentScore": 8
       }
     ],
-    "talentScore": 51.6
+    "talentScore": 49.4
   },
   {
     "id": "bccebb85-1094-41a6-ac35-14e521fa9f92",
@@ -81700,7 +82123,7 @@
     "number": "7",
     "grade": "Premier B Women's",
     "club": "",
-    "games": 8,
+    "games": 9,
     "goals": 0,
     "bog": 7,
     "bogFirsts": 0,
@@ -81729,6 +82152,15 @@
       {
         "date": "2026-05-02",
         "round": "Round 3",
+        "grade": "Premier B Women's",
+        "goals": 0,
+        "bog": 0,
+        "inBest": false,
+        "talentScore": 0
+      },
+      {
+        "date": "2026-05-30",
+        "round": "Round 7",
         "grade": "Premier B Women's",
         "goals": 0,
         "bog": 0,
@@ -81781,7 +82213,7 @@
         "talentScore": 0
       }
     ],
-    "talentScore": 19.8
+    "talentScore": 18.7
   },
   {
     "id": "ee3d4169-2dd4-4ffd-badf-d3f5a85371f0",
@@ -81815,7 +82247,7 @@
     "number": "35",
     "grade": "Premier B Women's",
     "club": "",
-    "games": 14,
+    "games": 15,
     "goals": 6,
     "bog": 17,
     "bogFirsts": 0,
@@ -81876,6 +82308,15 @@
         "bog": 2,
         "inBest": true,
         "talentScore": 21
+      },
+      {
+        "date": "2026-05-30",
+        "round": "Round 7",
+        "grade": "Premier B Women's",
+        "goals": 0,
+        "bog": 0,
+        "inBest": false,
+        "talentScore": 0
       },
       {
         "date": "2026-06-13",
@@ -81950,7 +82391,7 @@
         "talentScore": 29
       }
     ],
-    "talentScore": 44.4
+    "talentScore": 42.9
   },
   {
     "id": "249f93c8-f81f-4597-af04-466b31a09d33",
@@ -81958,11 +82399,11 @@
     "number": "14",
     "grade": "Premier B Women's",
     "club": "",
-    "games": 13,
+    "games": 14,
     "goals": 1,
-    "bog": 18,
+    "bog": 21,
     "bogFirsts": 1,
-    "bestCount": 5,
+    "bestCount": 6,
     "wins": 0,
     "captainGames": 0,
     "history": [
@@ -82019,6 +82460,15 @@
         "bog": 0,
         "inBest": false,
         "talentScore": 0
+      },
+      {
+        "date": "2026-05-30",
+        "round": "Round 7",
+        "grade": "Premier B Women's",
+        "goals": 0,
+        "bog": 3,
+        "inBest": true,
+        "talentScore": 24
       },
       {
         "date": "2026-06-13",
@@ -82084,7 +82534,7 @@
         "talentScore": 54
       }
     ],
-    "talentScore": 43.0
+    "talentScore": 47.8
   },
   {
     "id": "175008ae-a0b2-4353-ac62-437286f5d748",
@@ -82092,7 +82542,7 @@
     "number": "21",
     "grade": "Premier B Women's",
     "club": "",
-    "games": 9,
+    "games": 10,
     "goals": 1,
     "bog": 0,
     "bogFirsts": 0,
@@ -82146,6 +82596,15 @@
         "talentScore": 0
       },
       {
+        "date": "2026-05-30",
+        "round": "Round 7",
+        "grade": "Premier B Women's",
+        "goals": 0,
+        "bog": 0,
+        "inBest": false,
+        "talentScore": 0
+      },
+      {
         "date": "2026-06-13",
         "round": "Round 8",
         "grade": "Premier B Women's",
@@ -82182,7 +82641,7 @@
         "talentScore": 0
       }
     ],
-    "talentScore": 1.7
+    "talentScore": 1.6
   },
   {
     "id": "6acd4e54-30e6-40a7-96ab-f4f0cc8239c2",
@@ -82270,7 +82729,7 @@
     "number": "20",
     "grade": "Premier B Women's",
     "club": "",
-    "games": 11,
+    "games": 12,
     "goals": 2,
     "bog": 8,
     "bogFirsts": 0,
@@ -82333,6 +82792,15 @@
         "talentScore": 0
       },
       {
+        "date": "2026-05-30",
+        "round": "Round 7",
+        "grade": "Premier B Women's",
+        "goals": 0,
+        "bog": 0,
+        "inBest": false,
+        "talentScore": 0
+      },
+      {
         "date": "2026-06-13",
         "round": "Round 8",
         "grade": "Premier B Women's",
@@ -82378,7 +82846,7 @@
         "talentScore": 0
       }
     ],
-    "talentScore": 22.3
+    "talentScore": 21.4
   },
   {
     "id": "829a17e3-60b1-4046-bd8c-bbb6eb9de9fb",
@@ -82511,7 +82979,7 @@
     "number": "16",
     "grade": "Premier B Women's",
     "club": "",
-    "games": 15,
+    "games": 16,
     "goals": 0,
     "bog": 17,
     "bogFirsts": 2,
@@ -82567,6 +83035,15 @@
       {
         "date": "2026-05-23",
         "round": "Round 6",
+        "grade": "Premier B Women's",
+        "goals": 0,
+        "bog": 0,
+        "inBest": false,
+        "talentScore": 0
+      },
+      {
+        "date": "2026-05-30",
+        "round": "Round 7",
         "grade": "Premier B Women's",
         "goals": 0,
         "bog": 0,
@@ -82655,7 +83132,7 @@
         "talentScore": 0
       }
     ],
-    "talentScore": 38.2
+    "talentScore": 37.0
   },
   {
     "id": "fdbddbab-c084-4d97-900e-ca11fa999c3d",
@@ -82752,7 +83229,7 @@
     "number": "27",
     "grade": "Premier B Women's",
     "club": "",
-    "games": 12,
+    "games": 13,
     "goals": 0,
     "bog": 12,
     "bogFirsts": 0,
@@ -82815,6 +83292,15 @@
         "talentScore": 0
       },
       {
+        "date": "2026-05-30",
+        "round": "Round 7",
+        "grade": "Premier B Women's",
+        "goals": 0,
+        "bog": 0,
+        "inBest": false,
+        "talentScore": 0
+      },
+      {
         "date": "2026-06-13",
         "round": "Round 8",
         "grade": "Premier B Women's",
@@ -82869,7 +83355,7 @@
         "talentScore": 16
       }
     ],
-    "talentScore": 27.7
+    "talentScore": 26.6
   },
   {
     "id": "8ae9a40d-ecf4-42f7-8bd5-3fa2f63c6e96",
@@ -82877,7 +83363,7 @@
     "number": "32",
     "grade": "Premier B Women's",
     "club": "",
-    "games": 12,
+    "games": 13,
     "goals": 1,
     "bog": 5,
     "bogFirsts": 0,
@@ -82940,6 +83426,15 @@
         "talentScore": 0
       },
       {
+        "date": "2026-05-30",
+        "round": "Round 7",
+        "grade": "Premier B Women's",
+        "goals": 0,
+        "bog": 0,
+        "inBest": false,
+        "talentScore": 0
+      },
+      {
         "date": "2026-06-19",
         "round": "Round 9",
         "grade": "Premier B Women's",
@@ -82994,7 +83489,7 @@
         "talentScore": 0
       }
     ],
-    "talentScore": 13.0
+    "talentScore": 12.5
   },
   {
     "id": "01d9eeee-2f9f-4d66-8af7-db159b88a98c",
@@ -83002,11 +83497,11 @@
     "number": "11",
     "grade": "Premier B Women's",
     "club": "",
-    "games": 12,
+    "games": 13,
     "goals": 0,
-    "bog": 15,
+    "bog": 17,
     "bogFirsts": 1,
-    "bestCount": 4,
+    "bestCount": 5,
     "wins": 0,
     "captainGames": 0,
     "history": [
@@ -83065,6 +83560,15 @@
         "talentScore": 0
       },
       {
+        "date": "2026-05-30",
+        "round": "Round 7",
+        "grade": "Premier B Women's",
+        "goals": 0,
+        "bog": 2,
+        "inBest": true,
+        "talentScore": 16
+      },
+      {
         "date": "2026-06-13",
         "round": "Round 8",
         "grade": "Premier B Women's",
@@ -83119,7 +83623,7 @@
         "talentScore": 0
       }
     ],
-    "talentScore": 36.4
+    "talentScore": 39.4
   },
   {
     "id": "7998fdd6-87c4-432e-94ca-ca03e322f187",
@@ -83127,7 +83631,7 @@
     "number": "4",
     "grade": "Premier B Women's",
     "club": "",
-    "games": 14,
+    "games": 15,
     "goals": 1,
     "bog": 28,
     "bogFirsts": 2,
@@ -83179,6 +83683,15 @@
         "bog": 6,
         "inBest": true,
         "talentScore": 54
+      },
+      {
+        "date": "2026-05-30",
+        "round": "Round 7",
+        "grade": "Premier B Women's",
+        "goals": 0,
+        "bog": 0,
+        "inBest": false,
+        "talentScore": 0
       },
       {
         "date": "2026-06-13",
@@ -83262,7 +83775,7 @@
         "talentScore": 54
       }
     ],
-    "talentScore": 64.4
+    "talentScore": 62.2
   },
   {
     "id": "4f9996b7-f293-4d51-ab34-fa3a9925cd10",
@@ -83270,8 +83783,8 @@
     "number": "18",
     "grade": "Premier B Women's",
     "club": "",
-    "games": 15,
-    "goals": 9,
+    "games": 16,
+    "goals": 10,
     "bog": 14,
     "bogFirsts": 1,
     "bestCount": 3,
@@ -83331,6 +83844,15 @@
         "bog": 0,
         "inBest": false,
         "talentScore": 0
+      },
+      {
+        "date": "2026-05-30",
+        "round": "Round 7",
+        "grade": "Premier B Women's",
+        "goals": 1,
+        "bog": 0,
+        "inBest": false,
+        "talentScore": 5
       },
       {
         "date": "2026-06-13",
@@ -83414,7 +83936,7 @@
         "talentScore": 37
       }
     ],
-    "talentScore": 42.1
+    "talentScore": 42.0
   },
   {
     "id": "e6797578-4e1f-4e5e-9df5-7ed22d4e1e3a",
@@ -85657,7 +86179,7 @@
     "number": null,
     "grade": "Premier B Women's",
     "club": "",
-    "games": 15,
+    "games": 16,
     "goals": 0,
     "bog": 0,
     "bogFirsts": 0,
@@ -85713,6 +86235,15 @@
       {
         "date": "2026-05-23",
         "round": "Round 6",
+        "grade": "Premier B Women's",
+        "goals": 0,
+        "bog": 0,
+        "inBest": false,
+        "talentScore": 0
+      },
+      {
+        "date": "2026-05-30",
+        "round": "Round 7",
         "grade": "Premier B Women's",
         "goals": 0,
         "bog": 0,
@@ -86229,8 +86760,8 @@
     "number": "12",
     "grade": "Premier B Women's",
     "club": "",
-    "games": 15,
-    "goals": 31,
+    "games": 16,
+    "goals": 32,
     "bog": 12,
     "bogFirsts": 1,
     "bestCount": 3,
@@ -86290,6 +86821,15 @@
         "bog": 0,
         "inBest": false,
         "talentScore": 0
+      },
+      {
+        "date": "2026-05-30",
+        "round": "Round 7",
+        "grade": "Premier B Women's",
+        "goals": 1,
+        "bog": 0,
+        "inBest": false,
+        "talentScore": 5
       },
       {
         "date": "2026-06-13",
@@ -86373,7 +86913,7 @@
         "talentScore": 0
       }
     ],
-    "talentScore": 66.4
+    "talentScore": 65.5
   },
   {
     "id": "f9cd5b73-85df-4b4e-84ff-c2ca18b84bb4",
@@ -86381,11 +86921,11 @@
     "number": "42",
     "grade": "Premier B Women's",
     "club": "",
-    "games": 11,
+    "games": 12,
     "goals": 4,
-    "bog": 16,
+    "bog": 20,
     "bogFirsts": 0,
-    "bestCount": 7,
+    "bestCount": 8,
     "wins": 0,
     "captainGames": 0,
     "history": [
@@ -86444,6 +86984,15 @@
         "talentScore": 0
       },
       {
+        "date": "2026-05-30",
+        "round": "Round 7",
+        "grade": "Premier B Women's",
+        "goals": 0,
+        "bog": 4,
+        "inBest": true,
+        "talentScore": 32
+      },
+      {
         "date": "2026-07-18",
         "round": "Round 12",
         "grade": "Premier B Women's",
@@ -86489,7 +87038,7 @@
         "talentScore": 5
       }
     ],
-    "talentScore": 44.6
+    "talentScore": 52.0
   },
   {
     "id": "a0eaf554-7021-4d37-95a1-842b1b6aa699",
@@ -86497,7 +87046,7 @@
     "number": "4",
     "grade": "Premier B Women's",
     "club": "",
-    "games": 12,
+    "games": 13,
     "goals": 6,
     "bog": 7,
     "bogFirsts": 0,
@@ -86549,6 +87098,15 @@
         "bog": 0,
         "inBest": false,
         "talentScore": 5
+      },
+      {
+        "date": "2026-05-30",
+        "round": "Round 7",
+        "grade": "Premier B Women's",
+        "goals": 0,
+        "bog": 0,
+        "inBest": false,
+        "talentScore": 0
       },
       {
         "date": "2026-06-13",
@@ -86614,7 +87172,7 @@
         "talentScore": 0
       }
     ],
-    "talentScore": 24.8
+    "talentScore": 23.9
   },
   {
     "id": "0d00740a-20e8-4ac2-a7bc-af390325e170",
@@ -86622,7 +87180,7 @@
     "number": "15",
     "grade": "Premier B Women's",
     "club": "",
-    "games": 10,
+    "games": 11,
     "goals": 4,
     "bog": 1,
     "bogFirsts": 0,
@@ -86676,6 +87234,15 @@
         "talentScore": 0
       },
       {
+        "date": "2026-05-30",
+        "round": "Round 7",
+        "grade": "Premier B Women's",
+        "goals": 0,
+        "bog": 0,
+        "inBest": false,
+        "talentScore": 0
+      },
+      {
         "date": "2026-06-20",
         "round": "Round 9",
         "grade": "Premier B Women's",
@@ -86721,7 +87288,7 @@
         "talentScore": 0
       }
     ],
-    "talentScore": 8.9
+    "talentScore": 8.4
   },
   {
     "id": "a153befd-4f3d-4045-b864-8cd316d42655",
@@ -86729,7 +87296,7 @@
     "number": "7",
     "grade": "Premier B Women's",
     "club": "",
-    "games": 15,
+    "games": 16,
     "goals": 4,
     "bog": 19,
     "bogFirsts": 1,
@@ -86792,6 +87359,15 @@
         "talentScore": 0
       },
       {
+        "date": "2026-05-30",
+        "round": "Round 7",
+        "grade": "Premier B Women's",
+        "goals": 0,
+        "bog": 0,
+        "inBest": false,
+        "talentScore": 0
+      },
+      {
         "date": "2026-06-20",
         "round": "Round 9",
         "grade": "Premier B Women's",
@@ -86873,7 +87449,7 @@
         "talentScore": 0
       }
     ],
-    "talentScore": 46.0
+    "talentScore": 44.5
   },
   {
     "id": "fed04b91-e25e-4e4d-a450-62ce5159af0d",
@@ -86881,7 +87457,7 @@
     "number": "8",
     "grade": "Premier B Women's",
     "club": "",
-    "games": 16,
+    "games": 17,
     "goals": 0,
     "bog": 5,
     "bogFirsts": 0,
@@ -86937,6 +87513,15 @@
       {
         "date": "2026-05-23",
         "round": "Round 6",
+        "grade": "Premier B Women's",
+        "goals": 0,
+        "bog": 0,
+        "inBest": false,
+        "talentScore": 0
+      },
+      {
+        "date": "2026-05-30",
+        "round": "Round 7",
         "grade": "Premier B Women's",
         "goals": 0,
         "bog": 0,
@@ -87034,7 +87619,7 @@
         "talentScore": 0
       }
     ],
-    "talentScore": 10.0
+    "talentScore": 9.7
   },
   {
     "id": "7a9b3a55-69cd-4a98-b729-933e65c6cf3d",
@@ -87185,7 +87770,7 @@
     "number": "9",
     "grade": "Premier B Women's",
     "club": "",
-    "games": 7,
+    "games": 8,
     "goals": 1,
     "bog": 9,
     "bogFirsts": 0,
@@ -87239,6 +87824,15 @@
         "talentScore": 32
       },
       {
+        "date": "2026-05-30",
+        "round": "Round 7",
+        "grade": "Premier B Women's",
+        "goals": 0,
+        "bog": 0,
+        "inBest": false,
+        "talentScore": 0
+      },
+      {
         "date": "2026-06-13",
         "round": "Round 8",
         "grade": "Premier B Women's",
@@ -87257,7 +87851,7 @@
         "talentScore": 45
       }
     ],
-    "talentScore": 29.1
+    "talentScore": 27.2
   },
   {
     "id": "139a0223-20a5-41c8-bac3-355f6f1b3ee1",
@@ -87265,7 +87859,7 @@
     "number": "22",
     "grade": "Premier B Women's",
     "club": "",
-    "games": 12,
+    "games": 13,
     "goals": 11,
     "bog": 17,
     "bogFirsts": 1,
@@ -87328,6 +87922,15 @@
         "talentScore": 0
       },
       {
+        "date": "2026-05-30",
+        "round": "Round 7",
+        "grade": "Premier B Women's",
+        "goals": 0,
+        "bog": 0,
+        "inBest": false,
+        "talentScore": 0
+      },
+      {
         "date": "2026-06-13",
         "round": "Round 8",
         "grade": "Premier B Women's",
@@ -87382,7 +87985,7 @@
         "talentScore": 10
       }
     ],
-    "talentScore": 56.9
+    "talentScore": 54.6
   },
   {
     "id": "91b0e881-f28f-48b5-b6dd-c0eb5ff69595",
@@ -88266,11 +88869,11 @@
     "number": "59",
     "grade": "Premier B Women's",
     "club": "",
-    "games": 15,
+    "games": 16,
     "goals": 2,
-    "bog": 25,
+    "bog": 28,
     "bogFirsts": 3,
-    "bestCount": 5,
+    "bestCount": 6,
     "wins": 0,
     "captainGames": 0,
     "history": [
@@ -88322,6 +88925,15 @@
       {
         "date": "2026-05-23",
         "round": "Round 6",
+        "grade": "Premier B Women's",
+        "goals": 0,
+        "bog": 3,
+        "inBest": true,
+        "talentScore": 24
+      },
+      {
+        "date": "2026-05-30",
+        "round": "Round 7",
         "grade": "Premier B Women's",
         "goals": 0,
         "bog": 3,
@@ -88410,7 +89022,7 @@
         "talentScore": 54
       }
     ],
-    "talentScore": 58.9
+    "talentScore": 63.0
   },
   {
     "id": "87d6b06d-8e4c-4d44-a460-83c56713461b",
@@ -88721,7 +89333,7 @@
     "number": "6",
     "grade": "Premier B Women's",
     "club": "",
-    "games": 11,
+    "games": 12,
     "goals": 0,
     "bog": 0,
     "bogFirsts": 0,
@@ -88768,6 +89380,15 @@
       {
         "date": "2026-05-23",
         "round": "Round 6",
+        "grade": "Premier B Women's",
+        "goals": 0,
+        "bog": 0,
+        "inBest": false,
+        "talentScore": 0
+      },
+      {
+        "date": "2026-05-30",
+        "round": "Round 7",
         "grade": "Premier B Women's",
         "goals": 0,
         "bog": 0,
@@ -88837,7 +89458,7 @@
     "number": "5",
     "grade": "Premier B Women's",
     "club": "",
-    "games": 9,
+    "games": 10,
     "goals": 0,
     "bog": 0,
     "bogFirsts": 0,
@@ -88875,6 +89496,15 @@
       {
         "date": "2026-05-23",
         "round": "Round 6",
+        "grade": "Premier B Women's",
+        "goals": 0,
+        "bog": 0,
+        "inBest": false,
+        "talentScore": 0
+      },
+      {
+        "date": "2026-05-30",
+        "round": "Round 7",
         "grade": "Premier B Women's",
         "goals": 0,
         "bog": 0,
@@ -88935,7 +89565,7 @@
     "number": "1",
     "grade": "Premier B Women's",
     "club": "",
-    "games": 13,
+    "games": 14,
     "goals": 4,
     "bog": 11,
     "bogFirsts": 0,
@@ -88973,6 +89603,15 @@
       {
         "date": "2026-05-23",
         "round": "Round 6",
+        "grade": "Premier B Women's",
+        "goals": 0,
+        "bog": 0,
+        "inBest": false,
+        "talentScore": 0
+      },
+      {
+        "date": "2026-05-30",
+        "round": "Round 7",
         "grade": "Premier B Women's",
         "goals": 0,
         "bog": 0,
@@ -89061,7 +89700,7 @@
         "talentScore": 0
       }
     ],
-    "talentScore": 30.0
+    "talentScore": 28.9
   },
   {
     "id": "7d962085-acee-4073-b48a-592acf570a67",
@@ -89364,7 +90003,7 @@
     "number": "25",
     "grade": "Premier B Women's",
     "club": "",
-    "games": 16,
+    "games": 17,
     "goals": 0,
     "bog": 5,
     "bogFirsts": 0,
@@ -89420,6 +90059,15 @@
       {
         "date": "2026-05-23",
         "round": "Round 6",
+        "grade": "Premier B Women's",
+        "goals": 0,
+        "bog": 0,
+        "inBest": false,
+        "talentScore": 0
+      },
+      {
+        "date": "2026-05-30",
+        "round": "Round 7",
         "grade": "Premier B Women's",
         "goals": 0,
         "bog": 0,
@@ -89517,7 +90165,7 @@
         "talentScore": 0
       }
     ],
-    "talentScore": 10.0
+    "talentScore": 9.7
   },
   {
     "id": "e9c4d749-a39a-4bd5-a3e7-473aa4837043",
@@ -90311,7 +90959,7 @@
     "number": "2",
     "grade": "Premier B Women's",
     "club": "",
-    "games": 12,
+    "games": 13,
     "goals": 0,
     "bog": 4,
     "bogFirsts": 0,
@@ -90358,6 +91006,15 @@
       {
         "date": "2026-05-23",
         "round": "Round 6",
+        "grade": "Premier B Women's",
+        "goals": 0,
+        "bog": 0,
+        "inBest": false,
+        "talentScore": 0
+      },
+      {
+        "date": "2026-05-30",
+        "round": "Round 7",
         "grade": "Premier B Women's",
         "goals": 0,
         "bog": 0,
@@ -90428,7 +91085,7 @@
         "talentScore": 0
       }
     ],
-    "talentScore": 9.2
+    "talentScore": 8.9
   },
   {
     "id": "eab8510f-1df4-4d3f-9836-41a99260d3b4",
@@ -90436,7 +91093,7 @@
     "number": "14",
     "grade": "Premier B Women's",
     "club": "",
-    "games": 13,
+    "games": 14,
     "goals": 0,
     "bog": 4,
     "bogFirsts": 0,
@@ -90483,6 +91140,15 @@
       {
         "date": "2026-05-23",
         "round": "Round 6",
+        "grade": "Premier B Women's",
+        "goals": 0,
+        "bog": 0,
+        "inBest": false,
+        "talentScore": 0
+      },
+      {
+        "date": "2026-05-30",
+        "round": "Round 7",
         "grade": "Premier B Women's",
         "goals": 0,
         "bog": 0,
@@ -90562,7 +91228,7 @@
         "talentScore": 32
       }
     ],
-    "talentScore": 8.9
+    "talentScore": 8.6
   },
   {
     "id": "0f142d67-10d8-4bb3-8e2b-73052d55baf3",
@@ -90686,11 +91352,11 @@
     "number": "47",
     "grade": "Premier B Women's",
     "club": "",
-    "games": 15,
+    "games": 16,
     "goals": 0,
-    "bog": 17,
+    "bog": 22,
     "bogFirsts": 2,
-    "bestCount": 4,
+    "bestCount": 5,
     "wins": 0,
     "captainGames": 0,
     "history": [
@@ -90747,6 +91413,15 @@
         "bog": 1,
         "inBest": true,
         "talentScore": 8
+      },
+      {
+        "date": "2026-05-30",
+        "round": "Round 7",
+        "grade": "Premier B Women's",
+        "goals": 0,
+        "bog": 5,
+        "inBest": true,
+        "talentScore": 40
       },
       {
         "date": "2026-06-13",
@@ -90830,7 +91505,7 @@
         "talentScore": 0
       }
     ],
-    "talentScore": 38.2
+    "talentScore": 47.0
   },
   {
     "id": "0c3fb067-57f1-488a-8091-eef9ee6b621f",
@@ -91124,11 +91799,11 @@
     "number": "3",
     "grade": "Premier B Women's",
     "club": "",
-    "games": 14,
+    "games": 15,
     "goals": 1,
-    "bog": 12,
-    "bogFirsts": 1,
-    "bestCount": 3,
+    "bog": 18,
+    "bogFirsts": 2,
+    "bestCount": 4,
     "wins": 0,
     "captainGames": 0,
     "history": [
@@ -91185,6 +91860,15 @@
         "bog": 5,
         "inBest": true,
         "talentScore": 40
+      },
+      {
+        "date": "2026-05-30",
+        "round": "Round 7",
+        "grade": "Premier B Women's",
+        "goals": 0,
+        "bog": 6,
+        "inBest": true,
+        "talentScore": 54
       },
       {
         "date": "2026-06-13",
@@ -91259,7 +91943,7 @@
         "talentScore": 0
       }
     ],
-    "talentScore": 28.6
+    "talentScore": 41.6
   },
   {
     "id": "2d6420ce-275e-44c8-afb7-4b582560eee9",
@@ -91678,7 +92362,7 @@
     "number": null,
     "grade": "Premier B Women's",
     "club": "",
-    "games": 14,
+    "games": 15,
     "goals": 0,
     "bog": 0,
     "bogFirsts": 0,
@@ -91734,6 +92418,15 @@
       {
         "date": "2026-05-23",
         "round": "Round 6",
+        "grade": "Premier B Women's",
+        "goals": 0,
+        "bog": 0,
+        "inBest": false,
+        "talentScore": 0
+      },
+      {
+        "date": "2026-05-30",
+        "round": "Round 7",
         "grade": "Premier B Women's",
         "goals": 0,
         "bog": 0,
@@ -91821,7 +92514,7 @@
     "number": null,
     "grade": "Premier B Women's",
     "club": "",
-    "games": 15,
+    "games": 16,
     "goals": 0,
     "bog": 0,
     "bogFirsts": 0,
@@ -91877,6 +92570,15 @@
       {
         "date": "2026-05-23",
         "round": "Round 6",
+        "grade": "Premier B Women's",
+        "goals": 0,
+        "bog": 0,
+        "inBest": false,
+        "talentScore": 0
+      },
+      {
+        "date": "2026-05-30",
+        "round": "Round 7",
         "grade": "Premier B Women's",
         "goals": 0,
         "bog": 0,
@@ -92134,11 +92836,11 @@
     "number": "17",
     "grade": "Premier B Women's",
     "club": "",
-    "games": 13,
-    "goals": 17,
-    "bog": 20,
+    "games": 14,
+    "goals": 21,
+    "bog": 21,
     "bogFirsts": 1,
-    "bestCount": 5,
+    "bestCount": 6,
     "wins": 0,
     "captainGames": 0,
     "history": [
@@ -92177,6 +92879,15 @@
         "bog": 3,
         "inBest": true,
         "talentScore": 39
+      },
+      {
+        "date": "2026-05-30",
+        "round": "Round 7",
+        "grade": "Premier B Women's",
+        "goals": 4,
+        "bog": 1,
+        "inBest": true,
+        "talentScore": 28
       },
       {
         "date": "2026-06-13",
@@ -92260,7 +92971,7 @@
         "talentScore": 5
       }
     ],
-    "talentScore": 69.6
+    "talentScore": 74.6
   },
   {
     "id": "4abcaf62-b3a2-4b53-8b37-8efe41524762",
@@ -92581,11 +93292,11 @@
     "number": "15",
     "grade": "Premier B Women's",
     "club": "",
-    "games": 13,
-    "goals": 0,
-    "bog": 16,
-    "bogFirsts": 1,
-    "bestCount": 5,
+    "games": 14,
+    "goals": 1,
+    "bog": 22,
+    "bogFirsts": 2,
+    "bestCount": 6,
     "wins": 0,
     "captainGames": 0,
     "history": [
@@ -92633,6 +93344,15 @@
         "bog": 1,
         "inBest": true,
         "talentScore": 8
+      },
+      {
+        "date": "2026-05-30",
+        "round": "Round 7",
+        "grade": "Premier B Women's",
+        "goals": 1,
+        "bog": 6,
+        "inBest": true,
+        "talentScore": 59
       },
       {
         "date": "2026-06-13",
@@ -92707,7 +93427,7 @@
         "talentScore": 40
       }
     ],
-    "talentScore": 37.2
+    "talentScore": 51.6
   },
   {
     "id": "ca10c3df-ffcf-4199-95d4-a020759c097c",
@@ -93749,11 +94469,11 @@
     "number": null,
     "grade": "Premier B Women's",
     "club": "",
-    "games": 8,
-    "goals": 0,
-    "bog": 11,
+    "games": 9,
+    "goals": 1,
+    "bog": 14,
     "bogFirsts": 1,
-    "bestCount": 2,
+    "bestCount": 3,
     "wins": 0,
     "captainGames": 0,
     "history": [
@@ -93794,6 +94514,15 @@
         "talentScore": 0
       },
       {
+        "date": "2026-05-29",
+        "round": "Round 7",
+        "grade": "Premier B Women's",
+        "goals": 1,
+        "bog": 3,
+        "inBest": true,
+        "talentScore": 29
+      },
+      {
         "date": "2026-06-13",
         "round": "Round 8",
         "grade": "Premier B Women's",
@@ -93830,7 +94559,7 @@
         "talentScore": 40
       }
     ],
-    "talentScore": 33.2
+    "talentScore": 41.0
   },
   {
     "id": "ba2ede8e-ca39-4fcc-9b78-e4ed19425553",
@@ -93953,8 +94682,8 @@
     "number": "55",
     "grade": "Premier B Women's",
     "club": "",
-    "games": 12,
-    "goals": 1,
+    "games": 13,
+    "goals": 2,
     "bog": 11,
     "bogFirsts": 1,
     "bestCount": 3,
@@ -93996,6 +94725,15 @@
         "bog": 0,
         "inBest": false,
         "talentScore": 0
+      },
+      {
+        "date": "2026-05-30",
+        "round": "Round 7",
+        "grade": "Premier B Women's",
+        "goals": 1,
+        "bog": 0,
+        "inBest": false,
+        "talentScore": 5
       },
       {
         "date": "2026-06-13",
@@ -94070,7 +94808,7 @@
         "talentScore": 8
       }
     ],
-    "talentScore": 28.6
+    "talentScore": 28.8
   },
   {
     "id": "7eb8aef8-f759-4969-a77f-595587b482d5",
@@ -94131,7 +94869,7 @@
     "number": "57",
     "grade": "Premier B Women's",
     "club": "",
-    "games": 11,
+    "games": 12,
     "goals": 0,
     "bog": 7,
     "bogFirsts": 1,
@@ -94165,6 +94903,15 @@
         "bog": 6,
         "inBest": true,
         "talentScore": 54
+      },
+      {
+        "date": "2026-05-30",
+        "round": "Round 7",
+        "grade": "Premier B Women's",
+        "goals": 0,
+        "bog": 0,
+        "inBest": false,
+        "talentScore": 0
       },
       {
         "date": "2026-06-13",
@@ -94239,7 +94986,7 @@
         "talentScore": 0
       }
     ],
-    "talentScore": 18.7
+    "talentScore": 17.9
   },
   {
     "id": "846e2f2f-8368-4740-b06a-c1a651ea3600",
@@ -95219,7 +95966,7 @@
     "number": "25",
     "grade": "Premier B Women's",
     "club": "",
-    "games": 13,
+    "games": 14,
     "goals": 3,
     "bog": 20,
     "bogFirsts": 1,
@@ -95266,6 +96013,15 @@
       {
         "date": "2026-05-23",
         "round": "Round 6",
+        "grade": "Premier B Women's",
+        "goals": 0,
+        "bog": 0,
+        "inBest": false,
+        "talentScore": 0
+      },
+      {
+        "date": "2026-05-29",
+        "round": "Round 7",
         "grade": "Premier B Women's",
         "goals": 0,
         "bog": 0,
@@ -95345,7 +96101,7 @@
         "talentScore": 5
       }
     ],
-    "talentScore": 50.2
+    "talentScore": 48.4
   },
   {
     "id": "f78565f2-11a4-4c3f-b26b-a9cb67a0f6fa",
@@ -95353,7 +96109,7 @@
     "number": "8",
     "grade": "Premier B Women's",
     "club": "",
-    "games": 6,
+    "games": 7,
     "goals": 0,
     "bog": 0,
     "bogFirsts": 0,
@@ -95382,6 +96138,15 @@
       {
         "date": "2026-05-08",
         "round": "Round 4",
+        "grade": "Premier B Women's",
+        "goals": 0,
+        "bog": 0,
+        "inBest": false,
+        "talentScore": 0
+      },
+      {
+        "date": "2026-05-29",
+        "round": "Round 7",
         "grade": "Premier B Women's",
         "goals": 0,
         "bog": 0,
@@ -95424,7 +96189,7 @@
     "number": "20",
     "grade": "Premier B Women's",
     "club": "",
-    "games": 5,
+    "games": 6,
     "goals": 0,
     "bog": 0,
     "bogFirsts": 0,
@@ -95444,6 +96209,15 @@
       {
         "date": "2026-05-23",
         "round": "Round 6",
+        "grade": "Premier B Women's",
+        "goals": 0,
+        "bog": 0,
+        "inBest": false,
+        "talentScore": 0
+      },
+      {
+        "date": "2026-05-29",
+        "round": "Round 7",
         "grade": "Premier B Women's",
         "goals": 0,
         "bog": 0,
@@ -95548,11 +96322,11 @@
     "number": "30",
     "grade": "Premier B Women's",
     "club": "",
-    "games": 8,
+    "games": 9,
     "goals": 0,
-    "bog": 7,
+    "bog": 12,
     "bogFirsts": 0,
-    "bestCount": 2,
+    "bestCount": 3,
     "wins": 0,
     "captainGames": 0,
     "history": [
@@ -95602,6 +96376,15 @@
         "talentScore": 0
       },
       {
+        "date": "2026-05-29",
+        "round": "Round 7",
+        "grade": "Premier B Women's",
+        "goals": 0,
+        "bog": 5,
+        "inBest": true,
+        "talentScore": 40
+      },
+      {
         "date": "2026-06-12",
         "round": "Round 8",
         "grade": "Premier B Women's",
@@ -95629,7 +96412,7 @@
         "talentScore": 0
       }
     ],
-    "talentScore": 19.8
+    "talentScore": 32.0
   },
   {
     "id": "1cad7e19-9586-4bf8-b69a-70837ea5cb47",
@@ -97252,7 +98035,7 @@
     "number": "20",
     "grade": "Premier B Women's",
     "club": "",
-    "games": 8,
+    "games": 9,
     "goals": 0,
     "bog": 9,
     "bogFirsts": 1,
@@ -97281,6 +98064,15 @@
       {
         "date": "2026-05-16",
         "round": "Round 5",
+        "grade": "Premier B Women's",
+        "goals": 0,
+        "bog": 0,
+        "inBest": false,
+        "talentScore": 0
+      },
+      {
+        "date": "2026-05-30",
+        "round": "Round 7",
         "grade": "Premier B Women's",
         "goals": 0,
         "bog": 0,
@@ -97333,7 +98125,7 @@
         "talentScore": 24
       }
     ],
-    "talentScore": 27.6
+    "talentScore": 26.0
   },
   {
     "id": "6e6afbba-54f7-495b-a92d-c90996c0740c",
@@ -97341,7 +98133,7 @@
     "number": null,
     "grade": "Premier B Women's",
     "club": "",
-    "games": 11,
+    "games": 12,
     "goals": 0,
     "bog": 0,
     "bogFirsts": 0,
@@ -97361,6 +98153,15 @@
       {
         "date": "2026-05-23",
         "round": "Round 6",
+        "grade": "Premier B Women's",
+        "goals": 0,
+        "bog": 0,
+        "inBest": false,
+        "talentScore": 0
+      },
+      {
+        "date": "2026-05-30",
+        "round": "Round 7",
         "grade": "Premier B Women's",
         "goals": 0,
         "bog": 0,
@@ -97457,11 +98258,11 @@
     "number": null,
     "grade": "Premier B Women's",
     "club": "",
-    "games": 7,
+    "games": 8,
     "goals": 9,
-    "bog": 14,
+    "bog": 15,
     "bogFirsts": 0,
-    "bestCount": 5,
+    "bestCount": 6,
     "wins": 0,
     "captainGames": 0,
     "history": [
@@ -97502,6 +98303,15 @@
         "talentScore": 0
       },
       {
+        "date": "2026-05-29",
+        "round": "Round 7",
+        "grade": "Premier B Women's",
+        "goals": 0,
+        "bog": 1,
+        "inBest": true,
+        "talentScore": 8
+      },
+      {
         "date": "2026-06-13",
         "round": "Round 8",
         "grade": "Premier B Women's",
@@ -97529,7 +98339,7 @@
         "talentScore": 28
       }
     ],
-    "talentScore": 59.3
+    "talentScore": 58.3
   },
   {
     "id": "d7c33e67-00b4-4602-a14e-7a00ea3091c8",
@@ -98422,7 +99232,7 @@
     "number": "12",
     "grade": "Premier B Women's",
     "club": "",
-    "games": 12,
+    "games": 13,
     "goals": 0,
     "bog": 6,
     "bogFirsts": 0,
@@ -98465,6 +99275,15 @@
         "bog": 5,
         "inBest": true,
         "talentScore": 40
+      },
+      {
+        "date": "2026-05-30",
+        "round": "Round 7",
+        "grade": "Premier B Women's",
+        "goals": 0,
+        "bog": 0,
+        "inBest": false,
+        "talentScore": 0
       },
       {
         "date": "2026-06-13",
@@ -98539,7 +99358,7 @@
         "talentScore": 0
       }
     ],
-    "talentScore": 13.9
+    "talentScore": 13.3
   },
   {
     "id": "45e9d748-1626-4d74-93a9-06c484ed32cb",
@@ -99394,7 +100213,7 @@
     "number": "39",
     "grade": "Premier B Women's",
     "club": "",
-    "games": 7,
+    "games": 8,
     "goals": 0,
     "bog": 6,
     "bogFirsts": 1,
@@ -99414,6 +100233,15 @@
       {
         "date": "2026-05-15",
         "round": "Round 5",
+        "grade": "Premier B Women's",
+        "goals": 0,
+        "bog": 0,
+        "inBest": false,
+        "talentScore": 0
+      },
+      {
+        "date": "2026-05-29",
+        "round": "Round 7",
         "grade": "Premier B Women's",
         "goals": 0,
         "bog": 0,
@@ -99466,7 +100294,7 @@
         "talentScore": 0
       }
     ],
-    "talentScore": 20.4
+    "talentScore": 19.1
   },
   {
     "id": "dfbf898f-a20c-42f3-840f-c3d71a47a55a",
@@ -99589,11 +100417,11 @@
     "number": "18",
     "grade": "Premier B Women's",
     "club": "",
-    "games": 4,
+    "games": 5,
     "goals": 0,
-    "bog": 12,
+    "bog": 14,
     "bogFirsts": 0,
-    "bestCount": 3,
+    "bestCount": 4,
     "wins": 0,
     "captainGames": 0,
     "history": [
@@ -99625,6 +100453,15 @@
         "talentScore": 16
       },
       {
+        "date": "2026-05-30",
+        "round": "Round 7",
+        "grade": "Premier B Women's",
+        "goals": 0,
+        "bog": 2,
+        "inBest": true,
+        "talentScore": 16
+      },
+      {
         "date": "2026-06-13",
         "round": "Round 8",
         "grade": "Premier B Women's",
@@ -99634,7 +100471,7 @@
         "talentScore": 40
       }
     ],
-    "talentScore": 48.0
+    "talentScore": 50.1
   },
   {
     "id": "3b2cd6b2-88e0-4f30-a6f8-0fe175262dff",
@@ -99802,7 +100639,7 @@
     "number": null,
     "grade": "Premier B Women's",
     "club": "",
-    "games": 7,
+    "games": 8,
     "goals": 0,
     "bog": 0,
     "bogFirsts": 0,
@@ -99822,6 +100659,15 @@
       {
         "date": "2026-05-23",
         "round": "Round 6",
+        "grade": "Premier B Women's",
+        "goals": 0,
+        "bog": 0,
+        "inBest": false,
+        "talentScore": 0
+      },
+      {
+        "date": "2026-05-30",
+        "round": "Round 7",
         "grade": "Premier B Women's",
         "goals": 0,
         "bog": 0,
@@ -99882,7 +100728,7 @@
     "number": null,
     "grade": "Premier B Women's",
     "club": "",
-    "games": 16,
+    "games": 17,
     "goals": 1,
     "bog": 0,
     "bogFirsts": 0,
@@ -99902,6 +100748,15 @@
       {
         "date": "2026-05-23",
         "round": "Round 6",
+        "grade": "Premier B Women's",
+        "goals": 0,
+        "bog": 0,
+        "inBest": false,
+        "talentScore": 0
+      },
+      {
+        "date": "2026-05-30",
+        "round": "Round 7",
         "grade": "Premier B Women's",
         "goals": 0,
         "bog": 0,
@@ -100319,7 +101174,7 @@
     "number": null,
     "grade": "Premier B Women's",
     "club": "",
-    "games": 11,
+    "games": 12,
     "goals": 0,
     "bog": 5,
     "bogFirsts": 0,
@@ -100330,6 +101185,15 @@
       {
         "date": "2026-05-22",
         "round": "Round 6",
+        "grade": "Premier B Women's",
+        "goals": 0,
+        "bog": 0,
+        "inBest": false,
+        "talentScore": 0
+      },
+      {
+        "date": "2026-05-29",
+        "round": "Round 7",
         "grade": "Premier B Women's",
         "goals": 0,
         "bog": 0,
@@ -100427,7 +101291,7 @@
         "talentScore": 0
       }
     ],
-    "talentScore": 12.1
+    "talentScore": 11.5
   },
   {
     "id": "0820274a-ef68-4f84-b9c0-6aff1a7d0cbe",
@@ -100908,7 +101772,7 @@
     "number": "7",
     "grade": "Premier B Women's",
     "club": "",
-    "games": 6,
+    "games": 7,
     "goals": 6,
     "bog": 4,
     "bogFirsts": 0,
@@ -100919,6 +101783,15 @@
       {
         "date": "2026-05-23",
         "round": "Round 6",
+        "grade": "Premier B Women's",
+        "goals": 0,
+        "bog": 0,
+        "inBest": false,
+        "talentScore": 0
+      },
+      {
+        "date": "2026-05-30",
+        "round": "Round 7",
         "grade": "Premier B Women's",
         "goals": 0,
         "bog": 0,
@@ -100971,7 +101844,7 @@
         "talentScore": 10
       }
     ],
-    "talentScore": 25.3
+    "talentScore": 23.4
   },
   {
     "id": "c4208842-1470-4007-8e50-2aaae192890c",
@@ -101077,11 +101950,11 @@
     "number": "13",
     "grade": "Premier B Women's",
     "club": "",
-    "games": 6,
+    "games": 7,
     "goals": 1,
-    "bog": 0,
+    "bog": 5,
     "bogFirsts": 0,
-    "bestCount": 0,
+    "bestCount": 1,
     "wins": 0,
     "captainGames": 0,
     "history": [
@@ -101093,6 +101966,15 @@
         "bog": 0,
         "inBest": false,
         "talentScore": 0
+      },
+      {
+        "date": "2026-05-30",
+        "round": "Round 7",
+        "grade": "Premier B Women's",
+        "goals": 0,
+        "bog": 5,
+        "inBest": true,
+        "talentScore": 40
       },
       {
         "date": "2026-06-13",
@@ -101140,7 +102022,7 @@
         "talentScore": 0
       }
     ],
-    "talentScore": 2.0
+    "talentScore": 17.0
   },
   {
     "id": "6bdbe263-36e9-4d70-bc9e-b9bbee5c9a86",
@@ -101291,7 +102173,7 @@
     "number": "59",
     "grade": "Premier B Women's",
     "club": "",
-    "games": 7,
+    "games": 8,
     "goals": 1,
     "bog": 1,
     "bogFirsts": 0,
@@ -101302,6 +102184,15 @@
       {
         "date": "2026-05-23",
         "round": "Round 6",
+        "grade": "Premier B Women's",
+        "goals": 0,
+        "bog": 0,
+        "inBest": false,
+        "talentScore": 0
+      },
+      {
+        "date": "2026-05-30",
+        "round": "Round 7",
         "grade": "Premier B Women's",
         "goals": 0,
         "bog": 0,
@@ -101363,7 +102254,7 @@
         "talentScore": 0
       }
     ],
-    "talentScore": 4.9
+    "talentScore": 4.6
   },
   {
     "id": "35248248-ce11-4539-83cb-ef343f1b0859",
@@ -101419,6 +102310,263 @@
         "date": "2026-08-08",
         "round": "Round 15",
         "grade": "Division 3 Women's",
+        "goals": 0,
+        "bog": 0,
+        "inBest": false,
+        "talentScore": 0
+      }
+    ],
+    "talentScore": 0.0
+  },
+  {
+    "id": "d8b5f28f-431f-4a7b-abf5-217e8cb03aca",
+    "name": "Aleesha Whittle",
+    "number": null,
+    "grade": "Premier B Women's",
+    "club": "",
+    "games": 4,
+    "goals": 8,
+    "bog": 7,
+    "bogFirsts": 0,
+    "bestCount": 2,
+    "wins": 0,
+    "captainGames": 0,
+    "history": [
+      {
+        "date": "2026-05-29",
+        "round": "Round 7",
+        "grade": "Premier B Women's",
+        "goals": 0,
+        "bog": 0,
+        "inBest": false,
+        "talentScore": 0
+      },
+      {
+        "date": "2026-06-13",
+        "round": "Round 8",
+        "grade": "Premier B Women's",
+        "goals": 3,
+        "bog": 0,
+        "inBest": false,
+        "talentScore": 15
+      },
+      {
+        "date": "2026-06-20",
+        "round": "Round 9",
+        "grade": "Premier B Women's",
+        "goals": 4,
+        "bog": 3,
+        "inBest": true,
+        "talentScore": 44
+      },
+      {
+        "date": "2026-06-27",
+        "round": "Round 10",
+        "grade": "Premier B Women's",
+        "goals": 1,
+        "bog": 4,
+        "inBest": true,
+        "talentScore": 37
+      }
+    ],
+    "talentScore": 48.0
+  },
+  {
+    "id": "56e8b64e-c234-4d5a-a61d-a49009d3fd0a",
+    "name": "Georgia Smith",
+    "number": "39",
+    "grade": "Premier B Women's",
+    "club": "",
+    "games": 8,
+    "goals": 11,
+    "bog": 4,
+    "bogFirsts": 0,
+    "bestCount": 3,
+    "wins": 0,
+    "captainGames": 0,
+    "history": [
+      {
+        "date": "2026-05-30",
+        "round": "Round 7",
+        "grade": "Premier B Women's",
+        "goals": 2,
+        "bog": 1,
+        "inBest": true,
+        "talentScore": 18
+      },
+      {
+        "date": "2026-06-13",
+        "round": "Round 8",
+        "grade": "Premier B Women's",
+        "goals": 1,
+        "bog": 0,
+        "inBest": false,
+        "talentScore": 5
+      },
+      {
+        "date": "2026-06-20",
+        "round": "Round 9",
+        "grade": "Premier B Women's",
+        "goals": 1,
+        "bog": 0,
+        "inBest": false,
+        "talentScore": 5
+      },
+      {
+        "date": "2026-06-27",
+        "round": "Round 10",
+        "grade": "Premier B Women's",
+        "goals": 0,
+        "bog": 0,
+        "inBest": false,
+        "talentScore": 0
+      },
+      {
+        "date": "2026-07-25",
+        "round": "Round 13",
+        "grade": "Premier B Women's",
+        "goals": 4,
+        "bog": 2,
+        "inBest": true,
+        "talentScore": 36
+      },
+      {
+        "date": "2026-08-01",
+        "round": "Round 14",
+        "grade": "Premier B Women's",
+        "goals": 0,
+        "bog": 0,
+        "inBest": false,
+        "talentScore": 0
+      },
+      {
+        "date": "2026-08-08",
+        "round": "Round 15",
+        "grade": "Premier B Women's",
+        "goals": 3,
+        "bog": 1,
+        "inBest": true,
+        "talentScore": 23
+      },
+      {
+        "date": "2026-08-14",
+        "round": "Round 16",
+        "grade": "Premier B Women's",
+        "goals": 0,
+        "bog": 0,
+        "inBest": false,
+        "talentScore": 0
+      }
+    ],
+    "talentScore": 30.8
+  },
+  {
+    "id": "8a251735-6481-452f-bc92-c561b9e2ed7f",
+    "name": "Olivia Benston",
+    "number": "52",
+    "grade": "Premier B Women's",
+    "club": "",
+    "games": 8,
+    "goals": 0,
+    "bog": 12,
+    "bogFirsts": 0,
+    "bestCount": 3,
+    "wins": 0,
+    "captainGames": 0,
+    "history": [
+      {
+        "date": "2026-05-30",
+        "round": "Round 7",
+        "grade": "Premier B Women's",
+        "goals": 0,
+        "bog": 0,
+        "inBest": false,
+        "talentScore": 0
+      },
+      {
+        "date": "2026-06-13",
+        "round": "Round 8",
+        "grade": "Premier B Women's",
+        "goals": 0,
+        "bog": 0,
+        "inBest": false,
+        "talentScore": 0
+      },
+      {
+        "date": "2026-06-19",
+        "round": "Round 9",
+        "grade": "Premier B Women's",
+        "goals": 0,
+        "bog": 5,
+        "inBest": true,
+        "talentScore": 40
+      },
+      {
+        "date": "2026-06-27",
+        "round": "Round 10",
+        "grade": "Premier B Women's",
+        "goals": 0,
+        "bog": 2,
+        "inBest": true,
+        "talentScore": 16
+      },
+      {
+        "date": "2026-07-04",
+        "round": "Round 11",
+        "grade": "Premier B Women's",
+        "goals": 0,
+        "bog": 5,
+        "inBest": true,
+        "talentScore": 40
+      },
+      {
+        "date": "2026-07-18",
+        "round": "Round 12",
+        "grade": "Premier B Women's",
+        "goals": 0,
+        "bog": 0,
+        "inBest": false,
+        "talentScore": 0
+      },
+      {
+        "date": "2026-08-01",
+        "round": "Round 14",
+        "grade": "Premier B Women's",
+        "goals": 0,
+        "bog": 0,
+        "inBest": false,
+        "talentScore": 0
+      },
+      {
+        "date": "2026-06-28",
+        "round": "Round 10",
+        "grade": "Division 4 Women's",
+        "goals": 0,
+        "bog": 0,
+        "inBest": false,
+        "talentScore": 0
+      }
+    ],
+    "talentScore": 33.9
+  },
+  {
+    "id": "47365ba3-bdca-4b35-b724-c8584d677bc8",
+    "name": "Chunmin Zhou",
+    "number": null,
+    "grade": "Premier B Women's",
+    "club": "",
+    "games": 1,
+    "goals": 0,
+    "bog": 0,
+    "bogFirsts": 0,
+    "bestCount": 0,
+    "wins": 0,
+    "captainGames": 0,
+    "history": [
+      {
+        "date": "2026-05-30",
+        "round": "Round 7",
+        "grade": "Premier B Women's",
         "goals": 0,
         "bog": 0,
         "inBest": false,
@@ -101490,50 +102638,6 @@
     "talentScore": 25.0
   },
   {
-    "id": "d8b5f28f-431f-4a7b-abf5-217e8cb03aca",
-    "name": "Aleesha Whittle",
-    "number": null,
-    "grade": "Premier B Women's",
-    "club": "",
-    "games": 3,
-    "goals": 8,
-    "bog": 7,
-    "bogFirsts": 0,
-    "bestCount": 2,
-    "wins": 0,
-    "captainGames": 0,
-    "history": [
-      {
-        "date": "2026-06-13",
-        "round": "Round 8",
-        "grade": "Premier B Women's",
-        "goals": 3,
-        "bog": 0,
-        "inBest": false,
-        "talentScore": 15
-      },
-      {
-        "date": "2026-06-20",
-        "round": "Round 9",
-        "grade": "Premier B Women's",
-        "goals": 4,
-        "bog": 3,
-        "inBest": true,
-        "talentScore": 44
-      },
-      {
-        "date": "2026-06-27",
-        "round": "Round 10",
-        "grade": "Premier B Women's",
-        "goals": 1,
-        "bog": 4,
-        "inBest": true,
-        "talentScore": 37
-      }
-    ],
-    "talentScore": 55.4
-  },
-  {
     "id": "a410a01e-ec27-4f6a-bb71-e40424707c13",
     "name": "Emily Harley",
     "number": null,
@@ -101584,86 +102688,6 @@
       }
     ],
     "talentScore": 0.0
-  },
-  {
-    "id": "56e8b64e-c234-4d5a-a61d-a49009d3fd0a",
-    "name": "Georgia Smith",
-    "number": "39",
-    "grade": "Premier B Women's",
-    "club": "",
-    "games": 7,
-    "goals": 9,
-    "bog": 3,
-    "bogFirsts": 0,
-    "bestCount": 2,
-    "wins": 0,
-    "captainGames": 0,
-    "history": [
-      {
-        "date": "2026-06-13",
-        "round": "Round 8",
-        "grade": "Premier B Women's",
-        "goals": 1,
-        "bog": 0,
-        "inBest": false,
-        "talentScore": 5
-      },
-      {
-        "date": "2026-06-20",
-        "round": "Round 9",
-        "grade": "Premier B Women's",
-        "goals": 1,
-        "bog": 0,
-        "inBest": false,
-        "talentScore": 5
-      },
-      {
-        "date": "2026-06-27",
-        "round": "Round 10",
-        "grade": "Premier B Women's",
-        "goals": 0,
-        "bog": 0,
-        "inBest": false,
-        "talentScore": 0
-      },
-      {
-        "date": "2026-07-25",
-        "round": "Round 13",
-        "grade": "Premier B Women's",
-        "goals": 4,
-        "bog": 2,
-        "inBest": true,
-        "talentScore": 36
-      },
-      {
-        "date": "2026-08-01",
-        "round": "Round 14",
-        "grade": "Premier B Women's",
-        "goals": 0,
-        "bog": 0,
-        "inBest": false,
-        "talentScore": 0
-      },
-      {
-        "date": "2026-08-08",
-        "round": "Round 15",
-        "grade": "Premier B Women's",
-        "goals": 3,
-        "bog": 1,
-        "inBest": true,
-        "talentScore": 23
-      },
-      {
-        "date": "2026-08-14",
-        "round": "Round 16",
-        "grade": "Premier B Women's",
-        "goals": 0,
-        "bog": 0,
-        "inBest": false,
-        "talentScore": 0
-      }
-    ],
-    "talentScore": 26.1
   },
   {
     "id": "264acbde-2a80-4261-a015-91a40bce0f93",
@@ -101859,86 +102883,6 @@
       }
     ],
     "talentScore": 0.0
-  },
-  {
-    "id": "8a251735-6481-452f-bc92-c561b9e2ed7f",
-    "name": "Olivia Benston",
-    "number": "52",
-    "grade": "Premier B Women's",
-    "club": "",
-    "games": 7,
-    "goals": 0,
-    "bog": 12,
-    "bogFirsts": 0,
-    "bestCount": 3,
-    "wins": 0,
-    "captainGames": 0,
-    "history": [
-      {
-        "date": "2026-06-13",
-        "round": "Round 8",
-        "grade": "Premier B Women's",
-        "goals": 0,
-        "bog": 0,
-        "inBest": false,
-        "talentScore": 0
-      },
-      {
-        "date": "2026-06-19",
-        "round": "Round 9",
-        "grade": "Premier B Women's",
-        "goals": 0,
-        "bog": 5,
-        "inBest": true,
-        "talentScore": 40
-      },
-      {
-        "date": "2026-06-27",
-        "round": "Round 10",
-        "grade": "Premier B Women's",
-        "goals": 0,
-        "bog": 2,
-        "inBest": true,
-        "talentScore": 16
-      },
-      {
-        "date": "2026-07-04",
-        "round": "Round 11",
-        "grade": "Premier B Women's",
-        "goals": 0,
-        "bog": 5,
-        "inBest": true,
-        "talentScore": 40
-      },
-      {
-        "date": "2026-07-18",
-        "round": "Round 12",
-        "grade": "Premier B Women's",
-        "goals": 0,
-        "bog": 0,
-        "inBest": false,
-        "talentScore": 0
-      },
-      {
-        "date": "2026-08-01",
-        "round": "Round 14",
-        "grade": "Premier B Women's",
-        "goals": 0,
-        "bog": 0,
-        "inBest": false,
-        "talentScore": 0
-      },
-      {
-        "date": "2026-06-28",
-        "round": "Round 10",
-        "grade": "Division 4 Women's",
-        "goals": 0,
-        "bog": 0,
-        "inBest": false,
-        "talentScore": 0
-      }
-    ],
-    "talentScore": 36.3
   },
   {
     "id": "655102c6-6836-4dc3-9156-50d268932873",
